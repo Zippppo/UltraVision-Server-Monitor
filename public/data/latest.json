@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:00:46+08:00",
+  "generated_at": "2026-12-12T02:17:02+08:00",
   "host": "h20b",
   "owner_label": "xiaoqingguo",
   "owned_process_root": "/home/xiaoqingguo/",
@@ -39,7 +39,7 @@
       "filesystem_available_bytes": null,
       "filesystem_use_percent": null,
       "mountpoint": null,
-      "error": "Connection closed by 158.182.11.82 port 22"
+      "error": "Connection timed out during banner exchange\nConnection to 158.182.11.82 port 22 timed out"
     },
     {
       "label": "yuewang",
@@ -59,7 +59,7 @@
       "filesystem_available_bytes": null,
       "filesystem_use_percent": null,
       "mountpoint": null,
-      "error": "Connection closed by 158.182.11.82 port 22"
+      "error": "Connection timed out during banner exchange\nConnection to 158.182.11.82 port 22 timed out"
     },
     {
       "label": "Hxchen",
@@ -79,7 +79,7 @@
       "filesystem_available_bytes": null,
       "filesystem_use_percent": null,
       "mountpoint": null,
-      "error": "Connection closed by 158.182.11.82 port 22"
+      "error": "Connection timed out during banner exchange\nConnection to 158.182.11.82 port 22 timed out"
     }
   ]
 }
