@@ -278656,5 +278656,90 @@
         "error": "Connection timed out during banner exchange\nConnection to 158.182.11.82 port 22 timed out"
       }
     ]
+  },
+  {
+    "generated_at": "2026-12-12T04:00:22+08:00",
+    "host": "h20b",
+    "owner_label": "xiaoqingguo",
+    "owned_process_root": "/home/xiaoqingguo/",
+    "default_quota_gb": 800,
+    "filesystem_summary": {
+      "total_size_bytes": null,
+      "total_used_bytes": null,
+      "total_available_bytes": null,
+      "max_use_percent": null,
+      "filesystems": []
+    },
+    "gpu_summary": {
+      "status": "error",
+      "items": [],
+      "excluded_indices": [
+        7
+      ],
+      "error": "Connection closed by 158.182.11.82 port 22"
+    },
+    "status": "degraded",
+    "paths": [
+      {
+        "label": "Rongkun",
+        "path": "/home/xiaoqingguo/Rongkun",
+        "status": "error",
+        "quota_status": "ok",
+        "quota_bytes": 858993459200,
+        "quota_human": "800.00 GB",
+        "quota_used_percent": null,
+        "quota_remaining_bytes": null,
+        "quota_over_bytes": 0,
+        "bytes": null,
+        "human": null,
+        "filesystem": null,
+        "filesystem_size_bytes": null,
+        "filesystem_used_bytes": null,
+        "filesystem_available_bytes": null,
+        "filesystem_use_percent": null,
+        "mountpoint": null,
+        "error": "Connection closed by 158.182.11.82 port 22"
+      },
+      {
+        "label": "yuewang",
+        "path": "/home/xiaoqingguo/yuewang",
+        "status": "error",
+        "quota_status": "ok",
+        "quota_bytes": 858993459200,
+        "quota_human": "800.00 GB",
+        "quota_used_percent": null,
+        "quota_remaining_bytes": null,
+        "quota_over_bytes": 0,
+        "bytes": null,
+        "human": null,
+        "filesystem": null,
+        "filesystem_size_bytes": null,
+        "filesystem_used_bytes": null,
+        "filesystem_available_bytes": null,
+        "filesystem_use_percent": null,
+        "mountpoint": null,
+        "error": "Connection closed by 158.182.11.82 port 22"
+      },
+      {
+        "label": "Hxchen",
+        "path": "/home/xiaoqingguo/Hxchen",
+        "status": "error",
+        "quota_status": "ok",
+        "quota_bytes": 858993459200,
+        "quota_human": "800.00 GB",
+        "quota_used_percent": null,
+        "quota_remaining_bytes": null,
+        "quota_over_bytes": 0,
+        "bytes": null,
+        "human": null,
+        "filesystem": null,
+        "filesystem_size_bytes": null,
+        "filesystem_used_bytes": null,
+        "filesystem_available_bytes": null,
+        "filesystem_use_percent": null,
+        "mountpoint": null,
+        "error": "Connection closed by 158.182.11.82 port 22"
+      }
+    ]
   }
 ]
